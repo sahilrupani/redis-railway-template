@@ -1,5 +1,7 @@
 # Redis Railway Template
 
+[![Railway](https://img.shields.io/badge/Deploy%20on-Railway-0B0D0E?logo=railway&logoColor=white)](https://railway.app)
+
 A minimal Redis template for Railway using Docker.
 
 ## What You Get
